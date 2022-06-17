@@ -1,18 +1,1 @@
-1) Login to https://ecit-repo/artifactory
-
-2) Click "Set Me Up" in "Artifact Repository Browser"
-   2.1 Type your password in "Type password to insert your credentials to the code snippets"
-   2.2 Click "Generate Maven Settings"
-   2.3 Click "Generate Settings"
-   2.4 Click "Download Snippet" and save "settings.xml" to "C:\Users\<FID>\.m2"
-
-3) Go to browser and save "ecit-repo.fhlmc.com" certificate as "ecit-repo.cer" (Base-64 encoded X.509 .CER)
-
-4) keytool -import -file ecit-repo.cer -keystore ecit-repo.keystore
-password: changeit
-
-5) mvn clean package -Djavax.net.ssl.trustStore=../ecit-repo.keystore
-
-OR
-
-mvn -o -llr clean package
+test
